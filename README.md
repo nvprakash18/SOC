@@ -1,0 +1,2 @@
+# SOC
+bluetooth soc project
